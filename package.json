@@ -1,0 +1,12 @@
+{
+  "name": "shapeg-beauty-store",
+  "version": "1.0.0",
+  "description": "Shapeg Beauty Online Store",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}

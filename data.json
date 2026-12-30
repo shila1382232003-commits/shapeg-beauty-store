@@ -1,0 +1,48 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "رژ لب",
+      "price": 350000,
+      "image": "images/1.jpg",
+      "description": "رژ لب باکیفیت"
+    },
+    {
+      "id": 2,
+      "name": "کرم پودر",
+      "price": 700000,
+      "image": "images/2.jpg",
+      "description": "کرم پودر مناسب آرایش روزانه"
+    },
+    {
+      "id": 3,
+      "name": "ریمل",
+      "price": 400000,
+      "image": "images/3.jpg",
+      "description": "ریمل حجم دهنده"
+    },
+    {
+      "id": 4,
+      "name": "پالت سایه",
+      "price": 900000,
+      "image": "images/4.jpg",
+      "description": "پالت سایه چشم"
+    },
+    {
+      "id": 5,
+      "name": "لاک ناخون",
+      "price": 450000,
+      "image": "images/5.jpg",
+      "description": " لاکژل ناخون بارنگ زیبا"
+    },
+    {
+      "id": 6,
+      "name": "رژگونه",
+      "price": 500000,
+      "image": "images/6.jpg",
+      "description": "رژگونه باکیفیت"
+    }
+  ],
+  "orders": [],
+  "messages": []
+}

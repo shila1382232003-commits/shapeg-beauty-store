@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>شَپگ | فروشگاه لوازم آرایشی</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <a class="logo" href="index.html">شَپگ 🌸</a>
+  <nav>
+    <a href="index.html">خانه</a>
+    <a href="products.html">محصولات</a>
+    <a href="#about">درباره ما</a>
+    <a href="#contact">تماس با ما</a>
+  </nav>
+  <button class="cart-button" id="cartBtn">
+    🛒 سبد خرید (<span id="cartCount">0</span>)
+  </button>
+</header>
+
+<main>
+  <section class="hero">
+    <div>
+      <span class="eyebrow">زیبایی را با ما تجربه کنید</span>
+      <h1>زیبایی، اعتماد به نفس و درخشش تو 🌷</h1>
+      <p>جدیدترین محصولات آرایشی و مراقبتی را با شَپگ تجربه کن.</p>
+      <a href="products.html" class="main-button">مشاهده محصولات</a>
+    </div>
+    <div class="hero-decoration">🌸</div>
+  </section>
+
+  <section class="section">
+
+  <section class="about section" id="about">
+    <h2>درباره فروشگاه شَپگ</h2>
+    <p>
+      شَپگ یک فروشگاه اینترنتی محصولات آرایشی و بهداشتی است.
+      هدف ما ارائه محصولات متنوع و تجربه خریدی آسان و لذت‌بخش است.
+    </p>
+  </section>
+
+  <section class="contact section" id="contact">
+    <h2>تماس با ما</h2>
+    <p class="subtitle">پیام خود را برای ما ارسال کنید.</p>
+    <form id="contactForm">
+      <input type="text" name="name" placeholder="نام شما" required>
+      <input type="email" name="email" placeholder="ایمیل شما" required>
+      <textarea name="message" placeholder="پیام شما" required></textarea>
+      <button class="main-button" type="submit">ارسال پیام</button>
+    </form>
+    <p id="contactResult"></p>
+  </section>
+</main>
+
+<footer>
+  <p>طراحی شده با عشق توسط شیلا عبدلی 💗</p>
+  <p>تمامی حقوق متعلق به فروشگاه شَپگ است.</p>
+</footer>
+
+<div class="modal" id="cartModal">
+  <div class="modal-content">
+    <button class="close-modal" id="closeCart">✕</button>
+    <h2>سبد خرید من 🛍️</h2>
+    <div id="cartItems"></div>
+    <h3 id="cartTotal">مجموع: ۰ تومان</h3>
+    <form id="orderForm">
+      <input name="customerName" placeholder="نام و نام خانوادگی" required>
+      <input name="phone" placeholder="شماره تماس" required>
+      <textarea name="address" placeholder="آدرس کامل" required></textarea>
+      <button class="main-button" type="submit">ثبت سفارش</button>
+    </form>
+    <p id="orderResult"></p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
